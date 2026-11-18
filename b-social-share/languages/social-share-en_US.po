@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Social Share Block – Social Sharing Buttons for Posts and Pages 2.4.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/b-social-share\n"
+"Project-Id-Version: Social Share Block – Social Sharing Buttons for Posts and Pages 2.5.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/b-social-share-free\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-07-22T06:10:30+00:00\n"
+"POT-Creation-Date: 2026-11-18T05:29:35+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: b-social-share\n"
@@ -39,36 +39,159 @@ msgstr ""
 msgid "https://bplugins.com"
 msgstr ""
 
-#: inc/class_bssAdmin.php:18
-#: inc/class_bssAdmin.php:19
-msgid "Demo & Help"
-msgstr ""
-
-#: inc/class_bssAdmin.php:39
-msgid "JavaScript is required to load the B Social Share Dashboard."
-msgstr ""
-
-#: inc/class_bssAdmin.php:43
-msgid "Loading Dashboard..."
-msgstr ""
-
-#: inc/class_bssAdmin.php:51
-msgid "Shortcode"
-msgstr ""
-
-#: inc/class_bssAdmin.php:52
-msgid "Date"
-msgstr ""
-
-#: inc/class_bssAdmin.php:64
-#: build/shortcode.js:1
-msgid "Copy to Clipboard"
-msgstr ""
-
+#: inc/class-bss-promo-banner.php:426
 #: inc/class_bssPlugin.php:29
 #: inc/class_bssPlugin.php:32
 #: inc/class_bssPlugin.php:34
 msgid "B Social Share"
+msgstr ""
+
+#: inc/class-bss-promo-banner.php:434
+msgid "Social Share Block Biggest Black Friday Sale is Live – Up to 45% OFF!"
+msgstr ""
+
+#: inc/class-bss-promo-banner.php:437
+msgid "Upgrade to Social Share Block Pro at an exclusive Black Friday price! Unlock automated social posting, advanced share analytics, floating & popup displays, and 40+ stylish share buttons!"
+msgstr ""
+
+#: inc/class-bss-promo-banner.php:440
+msgid "Auto Post to 9+ Social Networks"
+msgstr ""
+
+#: inc/class-bss-promo-banner.php:441
+msgid "Click & Share Analytics"
+msgstr ""
+
+#: inc/class-bss-promo-banner.php:442
+msgid "Floating, Inline & Popup Display"
+msgstr ""
+
+#: inc/class-bss-promo-banner.php:443
+msgid "40+ Social Networks & Messengers"
+msgstr ""
+
+#: inc/class-bss-promo-banner.php:444
+msgid "Custom Colors, Shapes & Counter"
+msgstr ""
+
+#: inc/class-bss-promo-banner.php:450
+msgid "Unlock PRO Features →"
+msgstr ""
+
+#: inc/class-bss-promo-banner.php:457
+msgid "Dismiss"
+msgstr ""
+
+#: inc/class-bss-promo-banner.php:458
+msgid "Dismiss banner"
+msgstr ""
+
+#: inc/class-bss-promo-link.php:118
+msgid "Black Friday Sale – Up to 45% OFF!"
+msgstr ""
+
+#: inc/class_bssAdmin.php:22
+#: inc/class_bssAdmin.php:23
+msgid "Share Analytics"
+msgstr ""
+
+#: inc/class_bssAdmin.php:25
+msgid "See how often visitors click your share buttons, which networks they prefer and which posts get shared the most."
+msgstr ""
+
+#: inc/class_bssAdmin.php:27
+msgid "Today / 7 / 15 / 30 day share trends"
+msgstr ""
+
+#: inc/class_bssAdmin.php:28
+msgid "Top networks and top shared content"
+msgstr ""
+
+#: inc/class_bssAdmin.php:29
+msgid "Privacy-friendly: no personal data stored"
+msgstr ""
+
+#: inc/class_bssAdmin.php:33
+msgid "Auto Post"
+msgstr ""
+
+#: inc/class_bssAdmin.php:34
+msgid "B Social Share Auto Post"
+msgstr ""
+
+#: inc/class_bssAdmin.php:36
+msgid "Share every new post automatically to your social accounts — no copying links."
+msgstr ""
+
+#: inc/class_bssAdmin.php:38
+msgid "Facebook, LinkedIn, X, Threads, Pinterest, Telegram, Discord, Bluesky & Mastodon"
+msgstr ""
+
+#: inc/class_bssAdmin.php:39
+msgid "Rules, schedules and delivery logs"
+msgstr ""
+
+#: inc/class_bssAdmin.php:40
+msgid "Share templates with smart tags"
+msgstr ""
+
+#: inc/class_bssAdmin.php:44
+#: inc/class_bssAdmin.php:45
+msgid "Share Display"
+msgstr ""
+
+#: inc/class_bssAdmin.php:47
+msgid "Show share buttons across your whole site from one screen — inline, in a popup or in a fly-in."
+msgstr ""
+
+#: inc/class_bssAdmin.php:49
+msgid "Auto-insert buttons on posts, pages and WooCommerce products"
+msgstr ""
+
+#: inc/class_bssAdmin.php:50
+msgid "Share popup on scroll, time delay or exit-intent"
+msgstr ""
+
+#: inc/class_bssAdmin.php:51
+msgid "Animated fly-in at the bottom left or right"
+msgstr ""
+
+#: inc/class_bssAdmin.php:68
+msgid "Pro"
+msgstr ""
+
+#: inc/class_bssAdmin.php:77
+#: inc/class_bssAdmin.php:78
+msgid "Demo & Help"
+msgstr ""
+
+#: inc/class_bssAdmin.php:98
+msgid "JavaScript is required to load the B Social Share Dashboard."
+msgstr ""
+
+#: inc/class_bssAdmin.php:102
+msgid "Loading Dashboard..."
+msgstr ""
+
+#: inc/class_bssAdmin.php:125
+msgid "Pro Feature"
+msgstr ""
+
+#: inc/class_bssAdmin.php:134
+msgid "Buy Now"
+msgstr ""
+
+#: inc/class_bssAdmin.php:145
+msgid "Shortcode"
+msgstr ""
+
+#: inc/class_bssAdmin.php:146
+msgid "Date"
+msgstr ""
+
+#: inc/class_bssAdmin.php:158
+#: build/shortcode.js:1
+msgid "Copy to Clipboard"
 msgstr ""
 
 #: inc/class_bssPlugin.php:30
@@ -127,11 +250,11 @@ msgstr ""
 msgid "Update Social Share"
 msgstr ""
 
-#: inc/class_bssPlugin.php:107
+#: inc/class_bssPlugin.php:114
 msgid "Please provide a valid numeric ID."
 msgstr ""
 
-#: inc/class_bssPlugin.php:133
+#: inc/class_bssPlugin.php:140
 #, php-format
 msgid "Error: Social Share block with ID %d not found."
 msgstr ""
@@ -203,4 +326,64 @@ msgstr ""
 #: build/block.json
 msgctxt "block keyword"
 msgid "social buttons"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "ai social share"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "floating share bar"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "click to chat"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "share counter"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "share analytics"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "auto post"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "share display"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "whatsapp share"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "messenger share"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "share link"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "auto post sharing"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "custom share buttons"
 msgstr ""

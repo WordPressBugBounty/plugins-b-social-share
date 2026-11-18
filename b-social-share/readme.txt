@@ -1,18 +1,18 @@
 === Social Share Block – Help Visitors Spread Your Content Everywhere ===
-Contributors: bplugins, abuhayat, prosanta10
-Tags: share, social share, share buttons, social sharing, block
-Tested up to: 7.1
-Stable tag: 2.4.0
-Requires PHP: 7.4
-Requires at least: 6.5
+Contributors: bplugins, abuhayat,  prosanta10
 Donate link: https://www.buymeacoffee.com/abuhayat
+Tags: social share, share buttons, whatsapp share, auto post, block 
+Requires at least: 6.5
+Tested up to: 7.1
+Stable tag: 2.5.0
+Requires PHP: 7.4
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
 
 Add lightweight social share buttons to WordPress posts and pages. Gutenberg-native, fully customizable, with shortcode support and share themes.
-
+ 
 == Description ==
-
+ 
 **Turn every reader into a promoter – add fast, fully customizable social share buttons to any post or page without slowing your site down.**
 
 [**Social Share**](https://bplugins.com/products/b-social-share/) | [**Pricing**](https://bplugins.com/products/b-social-share/pricing/) | [**Support**](https://bplugins.com/support/) | [**Live Demos**](https://bblockswp.com/demo/social-share-all-demo/)
@@ -22,7 +22,7 @@ Help visitors share your content through supported social networks and messaging
 The plugin also supports shortcodes for displaying social sharing buttons in supported areas outside the standard block editor workflow.
 
 Use Social Share Block to add social sharing to blogs, business websites, marketing pages, developer documentation, portfolios, and other content-focused WordPress websites.
-
+  
 ### What Is Social Share Block?
 
 Social Share Block is a Gutenberg-based WordPress social sharing plugin for adding share buttons to your website. It helps visitors share articles, tutorials, pages, products, and other content using the available sharing options.
@@ -39,23 +39,29 @@ Need more than standard share buttons? The optional Pro offering adds social eng
 - **Full Style Control:** Customize icon size, color, background color, box-shadow, and borders.
 - **Lightweight & Fast:** Optimized for speed and performance – no heavy external scripts.
 - **Gutenberg Block:** Native block editor support with live preview and sidebar settings.
-- **Shortcode Support:** Place share buttons in any page, post, or widget.
+- **Shortcode Support:** Place share buttons in any page, post, or widget.  
+
 
 ### Pro Version – A Full Suite of Social Engagement Blocks
 
 Upgrade to [**Social Share Block Pro**](https://bplugins.com/products/b-social-share/pricing/) to unlock:
 
-- **Floating Share Bar:** A sticky, viewport-pinned share bar that follows the scroll, with show-on-all-pages / home / specific-pages visibility control.
-- **Click to Chat:** A floating WhatsApp, Messenger, Telegram, phone, SMS, or email contact button you can show site-wide.
-- **Share Locker:** Lock content until visitors share your page – great for coupons, downloads, and lead generation.
-- **Highlight to Share:** Let visitors select any text and share it instantly with a floating tooltip (click-to-tweet style).
-- **QR Code Share:** Generate a scannable QR code to the current page for quick mobile sharing.
-- **Follow Buttons:** Link visitors to your social profiles with follower counts.
-- **Click to Share & Share Card:** Pre-styled call-to-action share blocks.
-- **2 Premium Share Themes:** Animated icons and button-with-text styles.
-- **Interactive Animations:** Professional hover transform effects to catch the user's eye.
-- **Network Labels:** Show network names (e.g., "Share on Facebook") for higher CTR.
-- **One-Click Copy:** A dedicated "Copy URL" button for easy link sharing.
+- **Floating Share Bar** : a sticky, viewport-pinned share bar that follows the scroll, with show-on-all-pages / home / specific-pages visibility control.
+- **Click to Chat** : a floating WhatsApp, Messenger, Telegram, phone, SMS, or email contact button you can show site-wide.
+- **Share Locker** : lock content until visitors share your page; great for coupons, downloads, and lead generation.
+- **Highlight to Share** : let visitors select any text and share it instantly with a floating tooltip (click-to-tweet style).
+- **QR Code Share** : generate a scannable QR code to the current page for quick mobile sharing.
+- **Follow Buttons** : link visitors to your social profiles with follower counts.
+- **Click to Share** & **Share Card** : pre-styled call-to-action share blocks.
+- **Premium Share Themes** : animated icons and button-with-text styles.
+- **Interactive Animations** : professional hover transform effects to catch the user's eye.
+- **Network Labels** : show network names (e.g., "Share on Facebook") for higher CTR.
+- **One-Click Copy** : a dedicated "Copy URL" button for easy link sharing.
+- **AI Social Sharing** : let readers summarize or discuss your post in ChatGPT, Claude, Perplexity, Google AI, Grok and Mistral with one click.
+- **Share Display** : auto-insert share buttons on posts, pages and WooCommerce products, plus a share popup (scroll, time delay, exit-intent) and animated fly-ins — managed from one screen.
+- **Auto Post** : automatically publish new posts to Facebook, LinkedIn, X, Threads, Pinterest, Telegram, Discord, Bluesky and Mastodon with rules, schedules and logs.
+- **Share Templates & Smart Tags** : per-network share text with tags like {title}, {hashtags} and {price}, plus a "Share Now" button in the editor.
+- **Share Analytics** : share trends, top networks and top shared content in your dashboard.
 
 
 == Social Engagement Blocks ==
@@ -149,6 +155,13 @@ Available customization options depend on the selected block and its settings.
 - **Mobile Audiences:** Use QR Code Share and messaging options for mobile-friendly sharing.
 - **Community Websites:** Encourage visitors to distribute useful content across their social networks.
 
+## Happy User of Social Share Block? ## 
+
+- Join our [Facebook Community Group](https://www.facebook.com/share/g/18kgVFabgK/)
+- Learn from our tutorials on [YouTube Channel](https://www.youtube.com/@bplugins)
+- Or rate [Social Share Block](https://wordpress.org/support/plugin/b-social-share/reviews/#new-post) on WordPress
+
+
 ### How to Use – Quick Start
 
 1. Install and activate the **B Social Share** plugin.
@@ -158,7 +171,12 @@ Available customization options depend on the selected block and its settings.
 
 For installation help, see the Installation tab.
 
-Love the plugin? Want new features? Need support? **[Send your feedback](https://bplugins.com/support/ "Send feedback")**.
+
+= Feedback =
+Love the plugin? Want new features? Need support?  
+We’d love to hear from you:  
+📩 **[Send your feedback](https://bplugins.com/support/ "Send feedback")**
+
 
 ### Check out the Parent Plugin of this plugin-
 
@@ -179,20 +197,24 @@ Love the plugin? Want new features? Need support? **[Send your feedback](https:/
 
 [**Advanced Post Block**](https://bplugins.com/products/advanced-post-block/) – Show posts and custom posts in different layouts.
 
+
 == Installation ==
 
-**From your WordPress dashboard (recommended):**
+= From Gutenberg Editor: =
+1. Go to the WordPress Block/Gutenberg Editor
+2. Search For **B Social Share**
+3. Click on the **Social Share** to add the block
 
-1. Go to **Plugins → Add New**.
-2. Search for **"B Social Share"**.
-3. Click **Install Now**, then **Activate**.
-4. Add the **Social Share** block to any post or page from the Gutenberg editor.
+= Download & Upload: =
+1. Download the **B Social Share** plugin (*.zip file*)
+2. In your admin area, go to the Plugins menu and click on **Add New**
+3. Click on **Upload Plugin** and choose the **`b-social-share.zip`** file and click on **Install Now**
+4. Activate the plugin and Enjoy!
 
-**Manual installation:**
+= Manually: =
+1. Download and upload the **B Social Share** plugin to the **`/wp-content/plugins/`** directory 
+2. Activate the plugin through the Plugins menu in WordPress
 
-1. Download the plugin ZIP file and upload the folder to the `/wp-content/plugins/` directory (or upload the ZIP via **Plugins → Add New → Upload Plugin**).
-2. Activate the plugin through the **Plugins** menu in WordPress.
-3. Add the block from the Gutenberg editor, or use the shortcode in any page or widget.
 
 == Frequently Asked Questions ==
 
@@ -229,25 +251,110 @@ Yes. The Pro QR Code Share block generates a scannable QR code for sharing the c
 = Can I create a share-to-unlock campaign? =
 Yes. The optional Pro offering includes Share Locker for creating supported share-to-unlock experiences.
 
-
 = Can I customize the look of the share buttons? =
 Yes. You can choose from ready-made themes, switch between row and column layouts, and customize icon size, colors, background, box-shadow, and borders.
 
 = Where can I get support? =
-You can post your questions on the [support forum here](https://wordpress.org/support/plugin/b-social-share/).
+You can post your questions on the [support forum here](https://wordpress.org/support/plugin/b-social-share/)
+
 
 == Screenshots ==
 
-1. Social Share Admin Dashboard
-2. Add New Social Share (ShortCode)
-3. Default
-4. Theme One
-5. Theme Two
-6. Theme Three
-7. Theme Four
-8. Theme Five
-9. Gutenberg Block Support
-10. Gutenberg Block Settings
+1. 12 Sharing Blocks in One Plugin.
+2. Beautiful Share Buttons Anywhere: Add the Social Share block to any post or page, with 30+ networks.
+3. Full Control in the Block Editor.
+4. Share Modal on One Click: A single Share button opens a clean popup with every network and a copy-link option.
+5. Floating Share Bar: A sticky share bar that follows readers as they scroll, so sharing is always one tap away.
+6. QR Code Share: Let visitors scan a QR code to open your page instantly on their phone.
+7. Click to Chat: A floating chat button for WhatsApp, Messenger, Telegram, Viber, phone, SMS and email.
+8. Share Locker: Unlock bonus content with a share, a proven way to grow your reach and your list.
+9. AI Social Sharing: Let readers summarize your article with ChatGPT, Claude, Perplexity, Google AI or Grok.
+10. All Your Accounts in One Place: See every connected account, its status and when its token renews, at a glance.
+11. Share Every New Post Automatically: Rules decide which posts go where: by post type, category, delay and an optional custom message.
+12. Re-Share Evergreen Posts on a Schedule: Share older posts one at a time, with intervals, random order, sleep hours and sleep days.
+13. A Log for Every Share: Track every share, filter by result or network, open it on the network and retry failures.
+14. Smart Share Templates: Write the message once per network with smart tags, and preview exactly how it will look.
+15. Share & Post Right from the Editor: Share buttons, Post now to your connected accounts, or skip auto-posting for a single post.
+16. Share Analytics Dashboard: See shares over time and compare today, 7, 15 and 30 days. Cookie-free, with no personal data.
+17. Share Display: Inline, Popup & Fly-in: Add share buttons across your whole site from one screen, with no blocks needed.
+18. Guided Dashboard, Demos & Support: A quick-start screen, release notes and one-click links to the docs and the support team.
+
+
+== Changelog ==
+
+= 2.5.0 - 2026-11-18 =
+* New: Share Analytics, Auto Post and Share Display menus with a preview of each Pro screen.
+* New: AI Social Sharing block added to the dashboard Blocks list (Pro).
+* New: Pro features panel in the Social Share block settings sidebar.
+* Update SDK and Add Discount Banner.
+* Pro: Share Display — auto-insert share buttons, share popup and animated fly-ins from one screen.
+* Pro: Auto Post — publish new posts to Facebook, LinkedIn, X, Threads, Pinterest, Telegram, Discord, Bluesky and Mastodon.
+* Pro: Share Analytics — share trends, top networks and top shared content.
+* Pro: AI Social Sharing block — ChatGPT, Claude, Perplexity, Google AI, Grok and Mistral.
+
+= 2.4.0 - 2026-07-22 =
+* New: Added 10 brand-new Gutenberg blocks to expand social sharing options:
+    * Share Locker: Lock content until the visitor shares to a specified number of networks.
+    * Floating Share Bar: Display sharing buttons with site-wide, home page only, or page-specific visibility controls.
+    * Click to Chat: Direct chat links (WhatsApp, Telegram, Viber, Skype, etc.) with site-wide or page-specific visibility rules.
+    * QR Code Share: Responsive shareable QR codes with device-specific width/height (Desktop, Tablet, Mobile).
+    * Highlight to Share: Redesigned network manager with custom per-network values (Twitter/X handle, email, WhatsApp, subreddit).
+    * Follow Buttons: Social media profile follow buttons with in-editor management (add, edit, duplicate, reorder).
+    * Click to Share: Custom call-to-action boxes to easily share snippet texts.
+    * Share Card: Premium templates and cards to showcase sharing buttons beautifully.
+    * Share Count Total: Aggregate social share counter to display social proof.
+    * Share Modal Trigger: Pop-up modal containing sharing buttons triggered by user click.
+* Fix: Synchronized plugin version metadata across the main plugin header, block metadata, and readme.
+* Tweak: Improved UI styling, security escaping, and overall code quality across all blocks.
+
+* New: Highlight to Share — redesigned network manager (add, remove, reorder, change networks) plus an optional per-network share value (Twitter/X handle, recipient email, WhatsApp number, subreddit).
+* Tweak: Minor UI, escaping, and code-quality improvements across blocks.
+
+= 2.2.3 - 2026-07-14 =
+* Update: Improved Admin Dashboard.
+* Fixed: style and assets loading performance issue.
+
+= 2.2.2 - 2026-05-20 =
+* Fix: Removed all premium/trialware feature gating
+* Fix: Added source code repository link in readme
+* Fix: Corrected "Requires at least" version formatting to use major version numbers
+* Fix: Removed disallowed remote external script dependencies and loaded them locally
+* Fix: Added proper output escaping to shortcode callback return values for better security
+* Fix: Added `ABSPATH` checks to prevent direct file access in executable PHP files
+
+= 2.2.0 - 2026-03-29 =
+* **Update:** Improved block sidebar user interface for better usability
+* **Update:** Added new style customization options
+* **Update:** Minor UI improvements and code optimization
+
+= 2.0.1 =
+* Add New Dashboard
+
+= 2.0.0 - 2026-02-05 =
+* Updated with new a lot features and major updates of the plugin
+
+= 1.0.6 - 4 Aug 24 =
+* Add translate feature
+
+= 1.0.5 =
+* Add translate feature
+
+= 1.0.4 =
+* Social Item Overflow fix
+
+= 1.0.3 =
+* Reduce PHP Code
+* Performance improvement
+
+= 1.0.2 =
+* Reduce PHP Code.
+
+= 1.0.1 =
+* Performance improvement.
+
+= 1.0.0 =
+* Initial Release.
+
 
 == Source Code ==
 
@@ -323,68 +430,3 @@ This plugin bundles the following third-party JavaScript/PHP libraries.
 * **License:** GPL-2.0-or-later – [https://www.gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html)
 * **Purpose:** Provides an opt-in consent form for usage tracking and analytics to help improve the plugin. No data is sent before explicit user consent.
 * **External Services:** Communicates with `api.bplugins.com` (activation events) and `wp.freemius.com` (opt-in processing) only after user opt-in. See [bPlugins Privacy Policy](https://bplugins.com/privacy-policy) and [Freemius Privacy Policy](https://freemius.com/privacy/).
-
-== Changelog ==
-
-= 2.4.0 - 2026-07-22 =
-* New: Added 10 brand-new Gutenberg blocks to expand social sharing options:
-    * Share Locker: Lock content until the visitor shares to a specified number of networks.
-    * Floating Share Bar: Display sharing buttons with site-wide, home page only, or page-specific visibility controls.
-    * Click to Chat: Direct chat links (WhatsApp, Telegram, Viber, Skype, etc.) with site-wide or page-specific visibility rules.
-    * QR Code Share: Responsive shareable QR codes with device-specific width/height (Desktop, Tablet, Mobile).
-    * Highlight to Share: Redesigned network manager with custom per-network values (Twitter/X handle, email, WhatsApp, subreddit).
-    * Follow Buttons: Social media profile follow buttons with in-editor management (add, edit, duplicate, reorder).
-    * Click to Share: Custom call-to-action boxes to easily share snippet texts.
-    * Share Card: Premium templates and cards to showcase sharing buttons beautifully.
-    * Share Count Total: Aggregate social share counter to display social proof.
-    * Share Modal Trigger: Pop-up modal containing sharing buttons triggered by user click.
-* Fix: Synchronized plugin version metadata across the main plugin header, block metadata, and readme.
-* Tweak: Improved UI styling, security escaping, and overall code quality across all blocks.
-
-* New: Highlight to Share — redesigned network manager (add, remove, reorder, change networks) plus an optional per-network share value (Twitter/X handle, recipient email, WhatsApp number, subreddit).
-* Tweak: Minor UI, escaping, and code-quality improvements across blocks.
-
-= 2.2.3 - 2026-07-14 =
-* Update: Improved Admin Dashboard.
-* Fixed: style and assets loading performance issue.
-
-= 2.2.2 - 2026-05-20 =
-* Fix: Removed all premium/trialware feature gating
-* Fix: Added source code repository link in readme
-* Fix: Corrected "Requires at least" version formatting to use major version numbers
-* Fix: Removed disallowed remote external script dependencies and loaded them locally
-* Fix: Added proper output escaping to shortcode callback return values for better security
-* Fix: Added `ABSPATH` checks to prevent direct file access in executable PHP files
-
-= 2.2.0 - 2026-03-29 =
-* **Update:** Improved block sidebar user interface for better usability
-* **Update:** Added new style customization options
-* **Update:** Minor UI improvements and code optimization
-
-= 2.0.1 =
-* Add New Dashboard
-
-= 2.0.0 - 2026-02-05 =
-* Updated with new a lot features and major updates of the plugin
-
-= 1.0.6 - 4 Aug 24 =
-* Add translate feature
-
-= 1.0.5 =
-* Add translate feature
-
-= 1.0.4 =
-* Social Item Overflow fix
-
-= 1.0.3 =
-* Reduce PHP Code
-* Performance improvement
-
-= 1.0.2 =
-* Reduce PHP Code.
-
-= 1.0.1 =
-* Performance improvement.
-
-= 1.0.0 =
-* Initial Release.
