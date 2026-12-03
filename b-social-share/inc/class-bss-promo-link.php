@@ -5,10 +5,8 @@
  * This file handles the promotional / discount link shown under the plugin name
  * in the WordPress "Installed Plugins" list (wp-admin/plugins.php).
  *
- * To update for future campaigns (e.g. BFCM, New Year, Summer Sale):
- * - Change EXPIRATION_DATE (e.g. '2026-12-05 23:59:59')
- * - Change PROMO_URL (campaign landing page)
- * - Change PROMO_TEXT (discount text)
+ * The end date, discount and Pro check come from the sale (inc/admin/Deal.php),
+ * and the link opens the sale page in the admin.
  * - Change PROMO_COLOR (text color)
  * - Set ENABLED to false to turn off anytime
  *
@@ -33,15 +31,6 @@ if ( ! class_exists( __NAMESPACE__ . '\BSS_PromoLink' ) ) {
 
 		/** Set to false to disable this promo link anytime */
 		const ENABLED = true;
-
-		/** Expiration date: Link will automatically stop showing after this date & time */
-		const EXPIRATION_DATE = '2026-12-05 23:59:59';
-
-		/** Landing page link with campaign parameters */
-		const PROMO_URL = 'https://bplugins.com/products/b-social-share/pricing/?utm_source=admin&utm_medium=plugins&utm_campaign=bfcm2026';
-
-		/** Promotional link text */
-		const PROMO_TEXT = 'Black Friday Sale – Up to 45% OFF!';
 
 		/** Highlight color matching promotional style */
 		const PROMO_COLOR = '#ff7a00';
@@ -82,40 +71,27 @@ if ( ! class_exists( __NAMESPACE__ . '\BSS_PromoLink' ) ) {
 				return false;
 			}
 
-			// Hide when Pro is active (Free version only!)
-			if ( function_exists( 'bssb_fs' ) && method_exists( bssb_fs(), 'can_use_premium_code' ) && bssb_fs()->can_use_premium_code() ) {
-				return false;
-			}
-			if ( defined( 'BSSB_PRO_ACTIVE' ) && BSSB_PRO_ACTIVE ) {
-				return false;
-			}
-			if ( function_exists( 'is_plugin_active' ) && ( is_plugin_active( 'b-social-share-pro/plugin.php' ) || is_plugin_active( 'b-social-share-pro/index.php' ) ) ) {
-				return false;
-			}
-
-			// Expiration check: Automatically stops showing after December 5, 2026
-			if ( ! empty( self::EXPIRATION_DATE ) ) {
-				$expiry_timestamp = strtotime( self::EXPIRATION_DATE );
-				$current_time     = time();
-				if ( $expiry_timestamp && $current_time > $expiry_timestamp ) {
-					return false;
-				}
-			}
-
-			return true;
+			// End date and Pro check come from the sale (BSS\Admin\Deal).
+			return class_exists( __NAMESPACE__ . '\Deal' ) && Deal::isActive();
 		}
 
 		/**
-		 * Generate HTML markup for the promo link
+		 * Generate HTML markup for the promo link. Opens the sale page in the admin.
 		 *
 		 * @return string
 		 */
 		private function get_promo_html(): string {
 			return sprintf(
-				'<a href="%s" target="_blank" rel="noopener noreferrer" style="color: %s; font-weight: bold;">%s</a>',
-				esc_url( self::PROMO_URL ),
+				'<a href="%s" style="color: %s; font-weight: 700;">%s</a>',
+				esc_url( Deal::url() ),
 				esc_attr( self::PROMO_COLOR ),
-				esc_html__( 'Black Friday Sale – Up to 45% OFF!', 'b-social-share' )
+				esc_html(
+					sprintf(
+						/* translators: %s: The discount, e.g. "45%" or "up to 60%". */
+						__( 'Get Pro Now and Save %s in this BFCM!', 'b-social-share' ),
+						Deal::offText()
+					)
+				)
 			);
 		}
 

@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Social Share Block – Social Sharing Buttons for Posts and Pages 2.5.0\n"
+"Project-Id-Version: Social Share Block – Social Sharing Buttons for Posts and Pages 2.5.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/b-social-share-free\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T05:29:35+00:00\n"
+"POT-Creation-Date: 2026-12-02T06:22:05+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: b-social-share\n"
@@ -39,55 +39,91 @@ msgstr ""
 msgid "https://bplugins.com"
 msgstr ""
 
-#: inc/class-bss-promo-banner.php:426
+#. translators: %d: Lifetime discount percentage.
+#: inc/admin/Deal.php:95
+#, php-format
+msgid "up to %d%%"
+msgstr ""
+
+#. translators: %d: Discount percentage.
+#: inc/admin/Deal.php:97
+#, php-format
+msgid "%d%%"
+msgstr ""
+
+#. translators: %d: Lifetime discount percentage.
+#: inc/admin/Deal.php:123
+#, php-format
+msgid "UP TO %d%%"
+msgstr ""
+
+#. translators: %d: Discount percentage.
+#: inc/admin/Deal.php:125
+#, php-format
+msgid "%d%% OFF"
+msgstr ""
+
+#: inc/admin/Deal.php:129
+msgid "Black Friday Deal"
+msgstr ""
+
+#: inc/admin/Deal.php:130
+msgid "Black Friday"
+msgstr ""
+
+#: inc/class-bss-promo-banner.php:402
 #: inc/class_bssPlugin.php:29
 #: inc/class_bssPlugin.php:32
 #: inc/class_bssPlugin.php:34
 msgid "B Social Share"
 msgstr ""
 
-#: inc/class-bss-promo-banner.php:434
-msgid "Social Share Block Biggest Black Friday Sale is Live – Up to 45% OFF!"
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: inc/class-bss-promo-banner.php:413
+#, php-format
+msgid "Social Share Block Biggest Black Friday Sale is Live – Save %s!"
 msgstr ""
 
-#: inc/class-bss-promo-banner.php:437
+#: inc/class-bss-promo-banner.php:419
 msgid "Upgrade to Social Share Block Pro at an exclusive Black Friday price! Unlock automated social posting, advanced share analytics, floating & popup displays, and 40+ stylish share buttons!"
 msgstr ""
 
-#: inc/class-bss-promo-banner.php:440
+#: inc/class-bss-promo-banner.php:422
 msgid "Auto Post to 9+ Social Networks"
 msgstr ""
 
-#: inc/class-bss-promo-banner.php:441
+#: inc/class-bss-promo-banner.php:423
 msgid "Click & Share Analytics"
 msgstr ""
 
-#: inc/class-bss-promo-banner.php:442
+#: inc/class-bss-promo-banner.php:424
 msgid "Floating, Inline & Popup Display"
 msgstr ""
 
-#: inc/class-bss-promo-banner.php:443
+#: inc/class-bss-promo-banner.php:425
 msgid "40+ Social Networks & Messengers"
 msgstr ""
 
-#: inc/class-bss-promo-banner.php:444
+#: inc/class-bss-promo-banner.php:426
 msgid "Custom Colors, Shapes & Counter"
 msgstr ""
 
-#: inc/class-bss-promo-banner.php:450
+#: inc/class-bss-promo-banner.php:432
 msgid "Unlock PRO Features →"
 msgstr ""
 
-#: inc/class-bss-promo-banner.php:457
+#: inc/class-bss-promo-banner.php:439
 msgid "Dismiss"
 msgstr ""
 
-#: inc/class-bss-promo-banner.php:458
+#: inc/class-bss-promo-banner.php:440
 msgid "Dismiss banner"
 msgstr ""
 
-#: inc/class-bss-promo-link.php:118
-msgid "Black Friday Sale – Up to 45% OFF!"
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: inc/class-bss-promo-link.php:91
+#, php-format
+msgid "Get Pro Now and Save %s in this BFCM!"
 msgstr ""
 
 #: inc/class_bssAdmin.php:22
@@ -257,6 +293,67 @@ msgstr ""
 #: inc/class_bssPlugin.php:140
 #, php-format
 msgid "Error: Social Share block with ID %d not found."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "Black Friday · Cyber Monday"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "You are on the free version. Upgrade at our lowest price of the year and unlock 10 Pro blocks, premium share themes, animations and fixed positioning."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "Click to Chat block"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "A WhatsApp, Messenger or Telegram contact button"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "Share Locker block"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "Lock content until visitors share the page"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "Floating Share Bar block"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "A sticky share bar that follows the scroll"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "Highlight to Share block"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "Visitors select any text and share it"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "Share Count Total block"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "An animated share counter for social proof"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "Premium share themes"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+msgid "Animated icons, buttons with text and hover animations"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#, js-format
+msgid "Sale ends %s. Prices are in USD."
 msgstr ""
 
 #: build/shortcode.js:1

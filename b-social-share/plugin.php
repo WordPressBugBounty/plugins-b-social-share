@@ -3,7 +3,7 @@
  * Plugin Name: Social Share Block – Social Sharing Buttons for Posts and Pages
  * Plugin URI: https://bplugins.com/products/b-social-share
  * Description: Share your website/website-page link to social networks and mobile messengers
- * Version: 2.5.0
+ * Version: 2.5.1
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3 or later
@@ -18,9 +18,9 @@
  
 if (!defined('ABSPATH')) {
     exit;
-}
+} 
 
-define('BSSB_PLUGIN_VERSION', '2.5.0');
+define('BSSB_PLUGIN_VERSION', '2.5.1');
 define('BSSB_DIR_PATH', plugin_dir_path(__FILE__));
 define('BSSB_DIR_URL', plugin_dir_url(__FILE__)); 
 define('BSSB_PLUGIN_BASENAME', plugin_basename(__FILE__)); 
@@ -62,6 +62,9 @@ if (function_exists('bssb_fs')) {
 
 // Promotional Banner & Action Link (Free Version Only)
 if ( is_admin() ) {
+    // Black Friday sale page and sale facts, used by the promotions below.
+    require_once BSSB_DIR_PATH . 'inc/admin/Deal.php';
+
     if ( file_exists( BSSB_DIR_PATH . 'inc/class-bss-promo-banner.php' ) ) {
         require_once BSSB_DIR_PATH . 'inc/class-bss-promo-banner.php';
     }
@@ -70,6 +73,7 @@ if ( is_admin() ) {
     }
 }
 
+require_once BSSB_DIR_PATH . 'inc/class-bss-css-sanitizer.php';
 require_once BSSB_DIR_PATH . 'inc/class_bssPlugin.php';
 
 register_activation_hook(__FILE__, 'bssb_activate');

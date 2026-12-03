@@ -7,11 +7,8 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 if ( ! class_exists( __NAMESPACE__ . '\BSS_PromoBanner' ) ) {
 
     class BSS_PromoBanner {
+        // Dismissal is kept per user, so anyone who closed the banner before does not see it again.
         const DISMISSED_KEY   = 'bss_promo_banner_dismissed_permanent';
-        const EXPIRATION_DATE = '2026-12-05 23:59:59';
-
-        /** Target landing URL */
-        const COUPON_URL      = 'https://bplugins.com/products/b-social-share/pricing/?utm_source=admin&utm_medium=dashboard&utm_campaign=bfcm2026';
 
         public function __construct() {
             add_action( 'admin_notices',                     [ $this, 'render' ] );
@@ -84,15 +81,6 @@ if ( ! class_exists( __NAMESPACE__ . '\BSS_PromoBanner' ) ) {
         }
 
         /**
-         * Check if current date is past December 5, 2026
-         */
-        private function is_expired(): bool {
-            $expiry_timestamp = strtotime( self::EXPIRATION_DATE );
-            $current_time     = time();
-            return ( $current_time > $expiry_timestamp );
-        }
-
-        /**
          * Check if current user has permanently dismissed the banner
          */
         private function is_dismissed(): bool {
@@ -108,24 +96,13 @@ if ( ! class_exists( __NAMESPACE__ . '\BSS_PromoBanner' ) ) {
                 return true;
             }
 
-            // 2. Automatically remove after Dec 5, 2026
-            if ( $this->is_expired() ) {
+            // 2. Only while the sale runs and the site is not on Pro (BSS\Admin\Deal)
+            if ( ! class_exists( __NAMESPACE__ . '\Deal' ) || ! Deal::isActive() ) {
                 return true;
             }
 
             // 3. Never display again once dismissed by the user
             if ( $this->is_dismissed() ) {
-                return true;
-            }
-
-            // 4. Hide when Pro version is active (Free version only!)
-            if ( function_exists( 'bssb_fs' ) && method_exists( bssb_fs(), 'can_use_premium_code' ) && bssb_fs()->can_use_premium_code() ) {
-                return true;
-            }
-            if ( defined( 'BSSB_PRO_ACTIVE' ) && BSSB_PRO_ACTIVE ) {
-                return true;
-            }
-            if ( function_exists( 'is_plugin_active' ) && ( is_plugin_active( 'b-social-share-pro/plugin.php' ) || is_plugin_active( 'b-social-share-pro/index.php' ) ) ) {
                 return true;
             }
 
@@ -416,7 +393,6 @@ if ( ! class_exists( __NAMESPACE__ . '\BSS_PromoBanner' ) ) {
         public function render(): void {
             if ( $this->should_skip() ) { return; }
 
-            $coupon_url = esc_url( self::COUPON_URL );
             $icon_url   = esc_url( BSSB_DIR_URL . 'assets/images/pomo-icon.svg' );
             ?>
             <div id="bss-promo-banner" class="notice bss-promo-notice bss-promo-banner-wrap">
@@ -431,7 +407,13 @@ if ( ! class_exists( __NAMESPACE__ . '\BSS_PromoBanner' ) ) {
                 <div class="bss-content-zone">
                     <div class="bss-text-stack">
                         <div class="bss-headline">
-                            <span><?php esc_html_e( 'Social Share Block Biggest Black Friday Sale is Live – Up to 45% OFF!', 'b-social-share' ); ?></span>
+                            <span><?php
+                            echo esc_html( sprintf(
+                                /* translators: %s: The discount, e.g. "45%" or "up to 60%". */
+                                __( 'Social Share Block Biggest Black Friday Sale is Live – Save %s!', 'b-social-share' ),
+                                Deal::offText()
+                            ) );
+                            ?></span>
                         </div>
                         <div class="bss-subheadline">
                             <span><?php esc_html_e( 'Upgrade to Social Share Block Pro at an exclusive Black Friday price! Unlock automated social posting, advanced share analytics, floating & popup displays, and 40+ stylish share buttons!', 'b-social-share' ); ?></span>
@@ -446,7 +428,7 @@ if ( ! class_exists( __NAMESPACE__ . '\BSS_PromoBanner' ) ) {
                     </div>
 
                     <!-- CTA Button -->
-                    <a href="<?php echo esc_url( $coupon_url ); ?>" target="_blank" rel="noopener noreferrer" class="bss-btn-cta">
+                    <a href="<?php echo esc_url( Deal::url() ); ?>" class="bss-btn-cta">
                         <?php esc_html_e( 'Unlock PRO Features →', 'b-social-share' ); ?>
                     </a>
                 </div>

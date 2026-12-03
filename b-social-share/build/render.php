@@ -31,6 +31,11 @@ $bssb_frontend_keys = [
 	'direction'
 ];
 $bssb_allowed_attributes = array_intersect_key( $attributes, array_flip( $bssb_frontend_keys ) );
+
+// Validate every style value before it reaches the front-end <style> element (CSS injection fix).
+if ( class_exists( 'BSSB_CSS_Sanitizer' ) ) {
+	$bssb_allowed_attributes = BSSB_CSS_Sanitizer::attributes( $bssb_allowed_attributes );
+}
 ?>
 
 <div <?php echo get_block_wrapper_attributes(); ?> id="<?php echo esc_attr( $bssb_id ); ?>" data-attributes="<?php echo esc_attr( wp_json_encode( $bssb_allowed_attributes ) ); ?>">

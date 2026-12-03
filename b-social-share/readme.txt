@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: social share, share buttons, whatsapp share, auto post, block 
 Requires at least: 6.5
 Tested up to: 7.1
-Stable tag: 2.5.0
+Stable tag: 2.5.1
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
@@ -260,27 +260,41 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Screenshots ==
 
-1. 12 Sharing Blocks in One Plugin.
-2. Beautiful Share Buttons Anywhere: Add the Social Share block to any post or page, with 30+ networks.
-3. Full Control in the Block Editor.
-4. Share Modal on One Click: A single Share button opens a clean popup with every network and a copy-link option.
-5. Floating Share Bar: A sticky share bar that follows readers as they scroll, so sharing is always one tap away.
-6. QR Code Share: Let visitors scan a QR code to open your page instantly on their phone.
-7. Click to Chat: A floating chat button for WhatsApp, Messenger, Telegram, Viber, phone, SMS and email.
-8. Share Locker: Unlock bonus content with a share, a proven way to grow your reach and your list.
-9. AI Social Sharing: Let readers summarize your article with ChatGPT, Claude, Perplexity, Google AI or Grok.
-10. All Your Accounts in One Place: See every connected account, its status and when its token renews, at a glance.
-11. Share Every New Post Automatically: Rules decide which posts go where: by post type, category, delay and an optional custom message.
-12. Re-Share Evergreen Posts on a Schedule: Share older posts one at a time, with intervals, random order, sleep hours and sleep days.
-13. A Log for Every Share: Track every share, filter by result or network, open it on the network and retry failures.
-14. Smart Share Templates: Write the message once per network with smart tags, and preview exactly how it will look.
-15. Share & Post Right from the Editor: Share buttons, Post now to your connected accounts, or skip auto-posting for a single post.
-16. Share Analytics Dashboard: See shares over time and compare today, 7, 15 and 30 days. Cookie-free, with no personal data.
-17. Share Display: Inline, Popup & Fly-in: Add share buttons across your whole site from one screen, with no blocks needed.
-18. Guided Dashboard, Demos & Support: A quick-start screen, release notes and one-click links to the docs and the support team.
-
+1. 12 Sharing Blocks in One Plugin: Social Share, Share Count, Share Modal, Floating Bar, Click to Share, Follow Buttons, Share Card, QR Code, Highlight, Click to Chat, Share Locker and AI Sharing.
+2. Beautiful Share Buttons Anywhere: Add the Social Share block to any post or page, with 30+ networks, ready-made themes, sizes and hover effects.
+3. Full Control in the Block Editor: Choose networks, theme, layout, colors, spacing and animations from the block sidebar, with a live preview.
+4. Show Your Total Shares: Add social proof with a live counter of how many times your page has been shared.
+5. Share Modal on One Click: A single Share button opens a clean popup with every network and a copy-link option.
+6. Floating Share Bar: A sticky share bar that follows readers as they scroll, so sharing is always one tap away.
+7. Click to Share Quotes: Turn your best lines into quotes that readers can share to X, Facebook, LinkedIn or WhatsApp in one click.
+8. Follow Buttons with Counts: Grow your audience with branded follow buttons for Facebook, Instagram, YouTube, X and more.
+9. Share Card: A friendly call-to-action card that invites readers to share your content on their favourite network.
+10. QR Code Share: Let visitors scan a QR code to open your page instantly on their phone.
+11. Highlight to Share: Readers select any text and share it straight away, with no copy and paste.
+12. Click to Chat: A floating chat button for WhatsApp, Messenger, Telegram, Viber, phone, SMS and email.
+13. Share Locker: Unlock bonus content with a share, a proven way to grow your reach and your list.
+14. AI Social Sharing: Let readers summarize your article with ChatGPT, Claude, Perplexity, Google AI or Grok.
+15. Auto Post to 9 Social Networks: Connect Facebook Pages, LinkedIn, Threads, Pinterest, X, Telegram, Discord, Bluesky and Mastodon.
+16. All Your Accounts in One Place: See every connected account, its status and when its token renews, at a glance.
+17. Share Every New Post Automatically: Rules decide which posts go where: by post type, category, delay and an optional custom message.
+18. Re-Share Evergreen Posts on a Schedule: Share older posts one at a time, with intervals, random order, sleep hours and sleep days.
+19. A Log for Every Share: Track every share, filter by result or network, open it on the network and retry failures.
+20. Smart Share Templates: Write the message once per network with smart tags, and preview exactly how it will look.
+21. Share & Post Right from the Editor: Share buttons, Post now to your connected accounts, or skip auto-posting for a single post.
+22. Share Analytics Dashboard: See shares over time and compare today, 7, 15 and 30 days. Cookie-free, with no personal data.
+23. Top Networks, Blocks & Content: Find out which networks, which blocks and which posts get shared the most.
+24. Share Display: Inline, Popup & Fly-in: Add share buttons across your whole site from one screen, with no blocks needed.
+25. Guided Dashboard, Demos & Support: A quick-start screen, release notes and one-click links to the docs and the support team.
+ 
 
 == Changelog ==
+
+= 2.5.1 - 2026-12-02 =
+* New: Black Friday deal page under the Social Share menu (free version only, hidden automatically after the sale ends).
+* Update: Black Friday sale extended to December 7, 2026 for the admin banner and the plugins-list link.
+* Update: The sale banner and plugins-list link now open the in-dashboard deal page.
+* Fix: Safer admin dashboard data loading, so empty or invalid data no longer breaks the dashboard.
+* Security: Fixed a CSS injection issue (Author+) where the block's style values (icon colour and gradient, background, border and shadow) were written into the front-end stylesheet without validation. Each value is now validated as a value of its CSS property in both the editor and the front end. Existing blocks keep their styles. Thanks to Yousef Shanableh for responsibly reporting this through WPScan.
 
 = 2.5.0 - 2026-11-18 =
 * New: Share Analytics, Auto Post and Share Display menus with a preview of each Pro screen.
